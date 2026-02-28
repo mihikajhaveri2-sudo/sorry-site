@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>I’m Sorry ❤️</title>
+  <style>
+    body {
+      background: linear-gradient(#ffe6f0, #fff);
+      font-family: 'Comic Sans MS', cursive;
+      text-align: center;
+      padding: 40px;
+      color: #444;
+    }
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 25px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+      max-width: 500px;
+      margin: auto;
+    }
+    h1 {
+      color: #ff4d6d;
+    }
+    button {
+      background: #ff4d6d;
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 20px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+    button:hover {
+      background: #ff1f4b;
+    }
+    .hidden {
+      display: none;
+      margin-top: 20px;
+    }
+    .heart {
+      font-size: 40px;
+    }
+  </style>
+</head>
+<body> 
+
+  <div class="card">
+    <h1>Hey My Love ❤️</h1>
+    <p>I made this little website just for you…</p>
+    <p>Because I really, really need to say something.</p> 
+
+    <button onclick="showMessage()">Click me 🥺</button> 
+
+    <div id="message" class="hidden">
+      <p class="heart">💔➡️❤️</p>
+      <p>
+        I know I overreacted and this fight was completely my fault.
+        I’m really sorry for hurting you and for acting immature.
+      </p>
+      <p>
+        You mean too much to me to let my anger speak louder than my love.
+      </p>
+      <p>
+        Please forgive your drama queen who loves you more than anything 😔❤️
+      </p>
+      <h3>Will you forgive me? 🥹</h3>
+      <button onclick="forgive()">Yes ❤️</button>
+    </div> 
+
+    <div id="forgiven" class="hidden">
+      <h2>YAY 🥹❤️</h2>
+      <p>You just made me the happiest person.</p>
+      <p>I promise to be calmer, better, and more understanding.</p>
+      <p>I love you forever 💕</p>
+      <p class="heart">💖💖💖</p>
+    </div>
+  </div> 
+
+  <script>
+    function showMessage() {
+      document.getElementById("message").classList.remove("hidden");
+    }
+    function forgive() {
+      document.getElementById("message").classList.add("hidden");
+      document.getElementById("forgiven").classList.remove("hidden");
+    }
+  </script> 
+
+</body>
+</html>
+
+
+
